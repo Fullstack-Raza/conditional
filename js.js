@@ -35,15 +35,39 @@ let prompt = require("prompt-sync")();
 //   h3.style.display = "block";
 // });
 
-let i = prompt("kitny clm chaea ? ");
-let n = prompt("kitny Row chaea ? ");
-console.log(i);
-console.log(n);
-for(let t = 0; t<i;t++){
-  for(let z = 0; z<n;z++){
+// let i = prompt("kitny clm chaea ? ");
+// let n = prompt("kitny Row chaea ? ");
+// console.log(i);
+// console.log(n);
+// for(let z = n; z>0;z--){
+//   for(let t = 0; t<i;t++){
+//    console.log();
+//   }
+//    process.stdout.write(n)
+// }
+
+// process.stdout.write("Hello ")
+
+// for(let j = 0 ; j<5;j++){
+//   console.log("*");
+//   for(let i = 0 ; i<j;i++){
+//     process.stdout.write("*") 
+//   }
+// }
+// let n = +prompt("number of cul")
+// for(let i = 0; i<=n;i++){
+//   for(let j = 0; j<i;j++){ 
+//     process.stdout.write("* ")
+//   }
+//   console.log();
+// }
+
+let x = +prompt("number do")
+for(let i = x ; i>=0 ; i--){
+  for(let j = i ; j>0;j--){
     process.stdout.write("* ")
   }
   console.log();
+  
+ 
 }
-
-// process.stdout.write("Hello ")
